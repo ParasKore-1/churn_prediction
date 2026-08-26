@@ -1,0 +1,398 @@
+{
+  "drivers": [
+    {
+      "feature": "Contract_Two year",
+      "display_name": "Contract_Two year",
+      "importance": 0.2678,
+      "lr_coefficient": -1.4125,
+      "direction": "Decreases Risk",
+      "impact": "High"
+    },
+    {
+      "feature": "Contract_One year",
+      "display_name": "Contract_One year",
+      "importance": 0.1847,
+      "lr_coefficient": -0.7153,
+      "direction": "Decreases Risk",
+      "impact": "High"
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "display_name": "InternetService_Fiber optic",
+      "importance": 0.1106,
+      "lr_coefficient": 1.2224,
+      "direction": "Increases Risk",
+      "impact": "High"
+    },
+    {
+      "feature": "OnlineSecurity_No internet service",
+      "display_name": "OnlineSecurity_No internet service",
+      "importance": 0.0691,
+      "lr_coefficient": -0.183,
+      "direction": "Decreases Risk",
+      "impact": "High"
+    },
+    {
+      "feature": "InternetService_No",
+      "display_name": "InternetService_No",
+      "importance": 0.0544,
+      "lr_coefficient": -0.183,
+      "direction": "Decreases Risk",
+      "impact": "High"
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "display_name": "PaymentMethod_Electronic check",
+      "importance": 0.0445,
+      "lr_coefficient": 0.4025,
+      "direction": "Increases Risk",
+      "impact": "Medium"
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "display_name": "StreamingMovies_Yes",
+      "importance": 0.0342,
+      "lr_coefficient": 0.4206,
+      "direction": "Increases Risk",
+      "impact": "Medium"
+    },
+    {
+      "feature": "tenure",
+      "display_name": "tenure",
+      "importance": 0.0261,
+      "lr_coefficient": -1.1562,
+      "direction": "Decreases Risk",
+      "impact": "Medium"
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "display_name": "OnlineSecurity_Yes",
+      "importance": 0.0205,
+      "lr_coefficient": -0.3349,
+      "direction": "Decreases Risk",
+      "impact": "Medium"
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "display_name": "PaperlessBilling_Yes",
+      "importance": 0.0179,
+      "lr_coefficient": 0.3364,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "TotalCharges",
+      "display_name": "TotalCharges",
+      "importance": 0.0163,
+      "lr_coefficient": 0.4865,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "display_name": "TechSupport_Yes",
+      "importance": 0.0141,
+      "lr_coefficient": -0.2686,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "MonthlyCharges",
+      "display_name": "MonthlyCharges",
+      "importance": 0.0137,
+      "lr_coefficient": -0.5462,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "display_name": "StreamingTV_Yes",
+      "importance": 0.0134,
+      "lr_coefficient": 0.3954,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "display_name": "MultipleLines_Yes",
+      "importance": 0.0119,
+      "lr_coefficient": 0.3247,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "OnlineBackup_No internet service",
+      "display_name": "OnlineBackup_No internet service",
+      "importance": 0.0113,
+      "lr_coefficient": -0.183,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "PhoneService_Yes",
+      "display_name": "PhoneService_Yes",
+      "importance": 0.0108,
+      "lr_coefficient": -0.348,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "OnlineBackup_Yes",
+      "display_name": "OnlineBackup_Yes",
+      "importance": 0.0103,
+      "lr_coefficient": -0.0707,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "PaymentMethod_Mailed check",
+      "display_name": "PaymentMethod_Mailed check",
+      "importance": 0.0102,
+      "lr_coefficient": 0.0523,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "MultipleLines_No phone service",
+      "display_name": "MultipleLines_No phone service",
+      "importance": 0.0096,
+      "lr_coefficient": -0.1893,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "SeniorCitizen_1",
+      "display_name": "SeniorCitizen_1",
+      "importance": 0.0095,
+      "lr_coefficient": 0.1539,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "gender_Male",
+      "display_name": "gender_Male",
+      "importance": 0.0087,
+      "lr_coefficient": 0.0306,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "PaymentMethod_Credit card (automatic)",
+      "display_name": "PaymentMethod_Credit card (automatic)",
+      "importance": 0.0081,
+      "lr_coefficient": -0.0007,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "Dependents_Yes",
+      "display_name": "Dependents_Yes",
+      "importance": 0.0079,
+      "lr_coefficient": -0.2312,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "DeviceProtection_Yes",
+      "display_name": "DeviceProtection_Yes",
+      "importance": 0.0075,
+      "lr_coefficient": 0.0412,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "Partner_Yes",
+      "display_name": "Partner_Yes",
+      "importance": 0.0069,
+      "lr_coefficient": 0.0188,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "DeviceProtection_No internet service",
+      "display_name": "DeviceProtection_No internet service",
+      "importance": 0.0,
+      "lr_coefficient": -0.183,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "TechSupport_No internet service",
+      "display_name": "TechSupport_No internet service",
+      "importance": 0.0,
+      "lr_coefficient": -0.183,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "StreamingTV_No internet service",
+      "display_name": "StreamingTV_No internet service",
+      "importance": 0.0,
+      "lr_coefficient": -0.183,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "StreamingMovies_No internet service",
+      "display_name": "StreamingMovies_No internet service",
+      "importance": 0.0,
+      "lr_coefficient": -0.183,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    }
+  ],
+  "top_drivers": [
+    {
+      "feature": "Contract_Two year",
+      "display_name": "Contract_Two year",
+      "importance": 0.2678,
+      "lr_coefficient": -1.4125,
+      "direction": "Decreases Risk",
+      "impact": "High"
+    },
+    {
+      "feature": "Contract_One year",
+      "display_name": "Contract_One year",
+      "importance": 0.1847,
+      "lr_coefficient": -0.7153,
+      "direction": "Decreases Risk",
+      "impact": "High"
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "display_name": "InternetService_Fiber optic",
+      "importance": 0.1106,
+      "lr_coefficient": 1.2224,
+      "direction": "Increases Risk",
+      "impact": "High"
+    },
+    {
+      "feature": "OnlineSecurity_No internet service",
+      "display_name": "OnlineSecurity_No internet service",
+      "importance": 0.0691,
+      "lr_coefficient": -0.183,
+      "direction": "Decreases Risk",
+      "impact": "High"
+    },
+    {
+      "feature": "InternetService_No",
+      "display_name": "InternetService_No",
+      "importance": 0.0544,
+      "lr_coefficient": -0.183,
+      "direction": "Decreases Risk",
+      "impact": "High"
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "display_name": "PaymentMethod_Electronic check",
+      "importance": 0.0445,
+      "lr_coefficient": 0.4025,
+      "direction": "Increases Risk",
+      "impact": "Medium"
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "display_name": "StreamingMovies_Yes",
+      "importance": 0.0342,
+      "lr_coefficient": 0.4206,
+      "direction": "Increases Risk",
+      "impact": "Medium"
+    },
+    {
+      "feature": "tenure",
+      "display_name": "tenure",
+      "importance": 0.0261,
+      "lr_coefficient": -1.1562,
+      "direction": "Decreases Risk",
+      "impact": "Medium"
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "display_name": "OnlineSecurity_Yes",
+      "importance": 0.0205,
+      "lr_coefficient": -0.3349,
+      "direction": "Decreases Risk",
+      "impact": "Medium"
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "display_name": "PaperlessBilling_Yes",
+      "importance": 0.0179,
+      "lr_coefficient": 0.3364,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "TotalCharges",
+      "display_name": "TotalCharges",
+      "importance": 0.0163,
+      "lr_coefficient": 0.4865,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "display_name": "TechSupport_Yes",
+      "importance": 0.0141,
+      "lr_coefficient": -0.2686,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "MonthlyCharges",
+      "display_name": "MonthlyCharges",
+      "importance": 0.0137,
+      "lr_coefficient": -0.5462,
+      "direction": "Decreases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "display_name": "StreamingTV_Yes",
+      "importance": 0.0134,
+      "lr_coefficient": 0.3954,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "display_name": "MultipleLines_Yes",
+      "importance": 0.0119,
+      "lr_coefficient": 0.3247,
+      "direction": "Increases Risk",
+      "impact": "Low"
+    }
+  ],
+  "feature_names": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "gender_Male",
+    "SeniorCitizen_1",
+    "Partner_Yes",
+    "Dependents_Yes",
+    "PhoneService_Yes",
+    "MultipleLines_No phone service",
+    "MultipleLines_Yes",
+    "InternetService_Fiber optic",
+    "InternetService_No",
+    "OnlineSecurity_No internet service",
+    "OnlineSecurity_Yes",
+    "OnlineBackup_No internet service",
+    "OnlineBackup_Yes",
+    "DeviceProtection_No internet service",
+    "DeviceProtection_Yes",
+    "TechSupport_No internet service",
+    "TechSupport_Yes",
+    "StreamingTV_No internet service",
+    "StreamingTV_Yes",
+    "StreamingMovies_No internet service",
+    "StreamingMovies_Yes",
+    "Contract_One year",
+    "Contract_Two year",
+    "PaperlessBilling_Yes",
+    "PaymentMethod_Credit card (automatic)",
+    "PaymentMethod_Electronic check",
+    "PaymentMethod_Mailed check"
+  ]
+}
