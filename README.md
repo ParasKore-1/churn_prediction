@@ -192,16 +192,4 @@ Dashboard will be live at: `http://localhost:5173`.
 | `GET` | `/customers/{id}` | Single customer profile with personalized risk root causes & retention playbook |
 | `POST` | `/predict` | Real-time ML inference for custom customer feature payload |
 
----
 
-## 💼 Resume Bullet Points (Ready to Copy)
-
-- **Engineered an end-to-end Customer Churn Prediction & Retention Platform** using **Python (XGBoost, scikit-learn)**, **FastAPI**, and **React**, achieving **79.95% Recall** and **0.8448 ROC-AUC** across 7,043 customer accounts.
-- **Constructed an interactive "What-If" Retention Strategy Simulator** reducing simulated customer churn propensity by up to **69%** via contract term migration and service bundle incentives.
-- **Architected high-throughput analytical SQL queries with Window Functions** (`AVG() OVER (PARTITION BY contract_type)`), segmenting $142k/mo in at-risk ARR by contract tier and tenure cohorts.
-- **Designed a full-stack REST API with FastAPI & SQLAlchemy**, implementing real-time model inference, automated database seeding, and modular data preprocessing pipelines.
-
----
-
-## 📄 License
-MIT License. Built for portfolio & enterprise analytics demonstration.
